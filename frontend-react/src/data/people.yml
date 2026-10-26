@@ -21,13 +21,13 @@ page:
 coreTeam:
   title: Core team
   members:
-    # - name: Samyabrata Roy
-    #   role: Founder & Club Administrator
-    #   team: Content
-    #   house: Nilgiri House
-    #   photo: team/sam.jpg
-    #   linkedin: https://www.linkedin.com/in/samyabrata23/
     # Roles are hidden for now; uncomment them to show them again.
+    - name: Samyabrata Roy
+      # role: Founder & Club Administrator
+      team: Content
+      house: Nilgiri House
+      photo: team/sam.jpg
+      linkedin: https://www.linkedin.com/in/samyabrata23/
     - name: Sukanya S
       # role: Core member [Content Team]
       team: Content
