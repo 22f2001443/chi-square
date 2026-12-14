@@ -4,8 +4,12 @@ export default function Tabs({ tabs }) {
   const [active, setActive] = useState(0);
   const id = useId();
   const current = tabs[active] ?? tabs[0];
+  // A single tab needs no tab bar: show its content on its own.
+  if (tabs.length === 1) {
+    return <p className="text-[15px] leading-relaxed text-body">{current.content}</p>;
+  }
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-3">
       <div role="tablist" aria-label="Event information" className="flex flex-wrap gap-1 self-start rounded-[10px] bg-surface p-1">
         {tabs.map((tab, i) => (
           <button
@@ -28,7 +32,7 @@ export default function Tabs({ tabs }) {
         role="tabpanel"
         id={`${id}-panel`}
         aria-labelledby={`${id}-tab-${active}`}
-        className="leading-relaxed text-body"
+        className="text-[15px] leading-relaxed text-body"
       >
         {current?.content}
       </p>

@@ -15,7 +15,7 @@ export default function Upcomings() {
 
       {scheduled.length > 0 && (
         <section aria-label="Upcoming events" className="bg-paper">
-          <Container className="flex flex-col gap-8 pt-6 pb-16">
+          <Container className="flex flex-col gap-6 pt-6 pb-16">
             {scheduled.map((event) => (
               <FeaturedEvent key={event.title} event={event} />
             ))}
