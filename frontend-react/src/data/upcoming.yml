@@ -21,7 +21,8 @@ recent:
   count: 3
 
 # Each upcoming event gets a featured card. Only `title` is required; leave
-# out anything you don't know yet. `poster` is a full URL or relative to
+# out anything you don't know yet. `speakerLink` turns the speaker into a link
+# to their profile (LinkedIn, homepage, ...). `poster` is a full URL or relative to
 # `public/`. Without it, a unique `id` loads <site.posterBaseUrl>/<id>.webp.
 # Keep the same id when moving an event into events.yml after it finishes.
 # Copy this template:
@@ -34,6 +35,7 @@ recent:
 #     time: 7:00 PM IST
 #     where: Online · Google Meet
 #     speaker: Speaker name, role
+#     speakerLink: https://www.linkedin.com/in/...
 #     poster: Posters/S01P01/03.png
 #     registerLink: https://forms.gle/...
 #     calendarLink: https://calendar.google.com/...
@@ -44,7 +46,8 @@ recent:
 #         content: A line about the speaker.
 events:
   # No poster yet: upload bibhu-rawat-session-dec-2026.webp to the Blob store
-  # and it appears here. Add registerLink and calendarLink once they exist.
+  # and it appears here. Add registerLink and calendarLink once they exist,
+  # and speakerLink for Bibhu's profile.
   - title: Explore Theoretical Computer Science from Statistical lens
     id: bibhu-rawat-session-dec-2026
     status: Registration opening soon
