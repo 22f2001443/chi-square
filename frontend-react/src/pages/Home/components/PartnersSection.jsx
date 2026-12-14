@@ -9,7 +9,7 @@ export default function PartnersSection() {
   if (!site.collaborators?.length) return null;
 
   return (
-    <section aria-labelledby="partners-title" className="border-t border-line bg-paper">
+    <section id="partners" aria-labelledby="partners-title" className="border-t border-line bg-paper">
       <Container className="flex flex-wrap items-center gap-x-12 gap-y-6 py-10">
         <h2
           id="partners-title"

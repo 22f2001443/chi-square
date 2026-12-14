@@ -9,7 +9,7 @@ export default function FormatsSection() {
   const kindByType = Object.fromEntries(kinds.map((k) => [k.type, k]));
 
   return (
-    <section aria-labelledby="formats-title" className="bg-surface">
+    <section id="formats" aria-labelledby="formats-title" className="bg-surface">
       <Container className="flex flex-col gap-8 py-16">
         <div className="flex max-w-160 flex-col gap-2.5">
           {formats.eyebrow && <Eyebrow>{formats.eyebrow}</Eyebrow>}

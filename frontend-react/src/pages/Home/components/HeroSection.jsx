@@ -7,7 +7,7 @@ export default function HeroSection() {
   const { hero = {}, stats = [] } = home;
 
   return (
-    <section aria-labelledby="hero-title" className="bg-ink text-on-ink">
+    <section id="hero" aria-labelledby="hero-title" className="bg-ink text-on-ink">
       <Container className="flex flex-wrap items-center gap-10 pt-14 pb-12">
         <div className="flex min-w-0 flex-[1_1_460px] flex-col gap-6">
           {hero.eyebrow && <Eyebrow tone="onInk">{hero.eyebrow}</Eyebrow>}

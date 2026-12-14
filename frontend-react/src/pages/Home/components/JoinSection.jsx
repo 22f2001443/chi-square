@@ -6,7 +6,7 @@ export default function JoinSection() {
   if (!join) return null;
 
   return (
-    <section aria-labelledby="join-title" className="bg-accent text-white">
+    <section id="join" aria-labelledby="join-title" className="bg-accent text-white">
       <Container className="flex flex-wrap items-center justify-between gap-8 py-12">
         <div className="flex flex-[1_1_480px] flex-col gap-3">
           <h2 id="join-title" className="text-[32px] leading-tight font-semibold tracking-[-0.02em]">

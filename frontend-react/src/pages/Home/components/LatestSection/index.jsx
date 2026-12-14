@@ -11,7 +11,7 @@ export default function LatestSection() {
   if (!latestEvents.length) return null;
 
   return (
-    <section aria-labelledby="latest-title" className="bg-paper">
+    <section id="latest" aria-labelledby="latest-title" className="bg-paper">
       <Container className="flex flex-col gap-8 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="flex flex-col gap-2.5">
