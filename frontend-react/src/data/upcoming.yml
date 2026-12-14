@@ -63,3 +63,23 @@ events:
           Madras, for a live session on TCS. Hear about research at IIT Madras
           from someone doing it, and bring your questions. Open to all
           students.
+
+  # Date, time and talk topic still to be confirmed. No poster yet: upload
+  # onkar-prashad-ghosh-talk-fireside.webp to the Blob store. Add
+  # registerLink once the form exists, calendarLink once the date is fixed,
+  # and speakerLink for his profile.
+  - title: Talk + Fireside Chat with Onkar Prashad Ghosh
+    id: onkar-prashad-ghosh-talk-fireside
+    status: Coming soon
+    date: TBA
+    time: TBA
+    where: Online · Google Meet
+    speaker: Onkar Prashad Ghosh, Indian Statistical Service (ISS) officer, has worked at the Ministry of Statistics and Programme Implementation (MoSPI)
+    tabs:
+      - label: Details
+        content: >-
+          Chi-Square, the Statistics Interest Group, hosts Onkar Prashad Ghosh,
+          an Indian Statistical Service (ISS) officer who has worked at the
+          Ministry of Statistics and Programme Implementation (MoSPI), for a
+          short talk followed by a fireside chat on his work and career path,
+          and open Q&A. Open to all students.
