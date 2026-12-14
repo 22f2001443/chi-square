@@ -19,6 +19,13 @@ favicon: logo_t.png
 # Events with an id and no explicit poster use <posterBaseUrl>/<id>.webp.
 posterBaseUrl: https://kjrgaezqumxrhnue.public.blob.vercel-storage.com/poster
 
+# Folders of public/ that have been uploaded to Vercel Blob with the same
+# paths (npm run upload-blob -- <folder>). Images in a listed folder load from
+# <blobBaseUrl>/<path> instead of from this site. Add a folder only after its
+# upload has finished, e.g. [Posters].
+blobBaseUrl: https://kjrgaezqumxrhnue.public.blob.vercel-storage.com
+blobFolders: []
+
 footer:
   institution: BS Degree, Indian Institute of Technology Madras
   location: Chennai, Tamil Nadu
