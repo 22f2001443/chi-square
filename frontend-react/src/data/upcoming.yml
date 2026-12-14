@@ -42,4 +42,21 @@ recent:
 #         content: What the session covers and who it is for.
 #       - label: Speaker
 #         content: A line about the speaker.
-events: []
+events:
+  # No poster yet: upload bibhu-rawat-session-dec-2026.webp to the Blob store
+  # and it appears here. Add registerLink and calendarLink once they exist.
+  - title: Explore Theoretical Computer Science from Statistical lens
+    id: bibhu-rawat-session-dec-2026
+    status: Registration opening soon
+    date: Saturday, 26 December 2026
+    time: 8:00 PM IST
+    where: Online · Google Meet
+    speaker: Bibhu Rawat, PhD scholar, Department of Computer Science and Engineering, IIT Madras
+    tabs:
+      - label: Details
+        content: >-
+          Chi-Square, the Statistics Interest Group, hosts Bibhu Rawat, a PhD
+          scholar in the Department of Computer Science and Engineering at IIT
+          Madras, for a live session on TCS. Hear about research at IIT Madras
+          from someone doing it, and bring your questions. Open to all
+          students.
