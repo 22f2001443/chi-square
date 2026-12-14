@@ -1,15 +1,17 @@
 import { useState } from "react";
 import Icon from "@/components/Icon";
+import SmartLink from "@/components/SmartLink";
 import { ButtonLink } from "@/components/ui";
 import seriesData from "@/data/series.yml";
 import { eventPoster } from "@/lib/eventPoster";
 import Tabs from "./components/Tabs";
 
+// [field, label, optional field holding a link for it]
 const DETAILS = [
   ["date", "Date"],
   ["time", "Time"],
   ["where", "Where"],
-  ["speaker", "Speaker"],
+  ["speaker", "Speaker", "speakerLink"],
 ];
 
 export default function FeaturedEvent({ event }) {
@@ -45,10 +47,21 @@ export default function FeaturedEvent({ event }) {
         <h2 className="text-[31px] leading-tight font-semibold tracking-[-0.02em]">{event.title}</h2>
         {details.length > 0 && (
           <dl className="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-x-6 gap-y-4">
-            {details.map(([key, label]) => (
+            {details.map(([key, label, linkKey]) => (
               <div key={key} className="flex flex-col gap-1">
                 <dt className="font-mono text-xs uppercase tracking-[0.08em] text-muted">{label}</dt>
-                <dd className="text-[15px] font-medium">{event[key]}</dd>
+                <dd className="text-[15px] font-medium">
+                  {linkKey && event[linkKey] ? (
+                    <SmartLink
+                      href={event[linkKey]}
+                      className="text-accent underline underline-offset-2 hover:text-accent-strong"
+                    >
+                      {event[key]}
+                    </SmartLink>
+                  ) : (
+                    event[key]
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
